@@ -1,0 +1,128 @@
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 1100;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s, visibility 0.3s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.r-cont{
+    max-width: 1200px;
+    width: 100%;
+    background-color: var(--modal-back);
+    display: flex;
+    flex-direction: column;
+    padding: var(--padding-med);
+    border-radius: var(--radius-med);
+    justify-content: center;
+    align-items: center;
+    gap: var(--gap-small);
+}
+
+.close-cont{
+    width: 100%;
+    display: flex;
+    justify-content: end;
+    margin-bottom: var(--margin-med);
+}
+
+.r-title{
+    font-size: var(--size-title);
+    color: var(--title-modal);
+    font-weight: 700;
+}
+
+.r-subtitle{
+    font-size: var(--size-subtitle);
+    color: var(--title-modal);
+    font-weight: 300;
+}
+
+.r-form{
+    display: flex;
+    flex-direction: row;
+    gap: var(--gap-med);
+}
+
+.r-btn{
+    width: 397px;
+    max-width: 100%;
+    padding: var(--padding-small);
+    border-radius: var(--radius-small);
+    border: none;
+    font-size: var(--size-med);
+    font-weight: 700;
+    color: black;
+    background-color: var(--secondary);
+    transition: filter 0.3s ease;
+    cursor: pointer;
+
+}
+
+.r-btn:hover{
+    filter: brightness(0.85);
+}
+
+.r-max{
+    width: 397px;
+    max-width: 100%;
+    padding: var(--padding-small);
+    border-radius: var(--radius-small);
+    border: none;
+    font-size: var(--size-med);
+    font-weight: 700;
+    color: white;
+    background: linear-gradient(90deg, #2F96F9, #9657E1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition: filter 0.3s ease;
+    cursor: pointer;
+}
+
+.r-max:hover{
+    filter: brightness(0.85);
+}
+
+.r-subscr{
+    font-size: var(--size--small);
+    color: var(--title-modal);
+}
+
+.pers_d{
+    text-decoration: none;
+    color: var(--title-modal);
+}
+
+@media (max-width:1024px) {
+    .r-cont{
+        width: 70%;
+    }
+
+    .r-btn{
+        max-width: 200px;
+    }
+    .r-max{
+        max-width: 200px;
+    }
+}
+
+@media (max-width:1024px) {
+    .r-cont{
+        width: 100%;
+        overflow: hidden;
+    }
+
+    
+}

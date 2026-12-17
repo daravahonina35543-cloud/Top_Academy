@@ -1,0 +1,100 @@
+header{
+    width: 100%;
+    display: flex;
+    padding-top: var(--padding-med);
+    justify-content:space-evenly;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header_cont{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    align-items: center;
+}
+
+.logo{
+    max-width: 78px;
+    width: 100%;
+    margin-right: var(--margin-med);
+}
+
+.navigation{
+    display: flex;
+    gap: var(--gap-med);
+}
+
+.nav-link{
+    text-decoration: none;
+    color: var(--text);
+}
+
+.geo_cont{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    
+}
+
+.geo{
+    max-width: 24px;
+    width: 100%;
+}
+
+.buton_cont{
+    display: flex;
+    gap: 15px;
+    
+}
+.burger{
+    width: 60px;
+    height: 60px;
+    background-color: var(--primary);
+    border-radius: 50%;
+    display: none;
+    border: none;
+    cursor: pointer;
+}
+.burger-line{
+    width: 30px;
+    height: 3px;
+    background-color: var(--title);
+}
+@media(max-width:1024px) {
+    .navigation{
+        display: none;
+        
+    }
+
+    .buton_cont{
+        display: none;
+        
+    }
+    .burger{
+        display: flex;
+        justify-content: center;
+    align-items: center;
+    gap: 5px;
+    flex-direction: column;
+    margin-left: 10px;
+    }
+}
+
+@media(max-width:768px){
+    .burger{
+        display: flex;
+    }
+}
+
+@media(max-width:320px){
+    .header_cont{
+        display: flex;
+        flex-direction: column;
+    }
+    .burger{
+        display: flex;
+    }
+}

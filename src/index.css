@@ -1,0 +1,39 @@
+:root {
+  --text: black;
+  --title: white;
+  --title-modal: #020747 ;
+
+  --primary:#D91344;
+  --secondary: #63D3BD;
+  --primary-dark: #8F0C2D;
+  --modal-back: #E9E9E9;
+
+  --size-med:24px;
+  --size-small:16px;
+  --size-title:40px;
+  --size-subtitle:20px;
+  
+
+  --margin-med:40px;
+
+
+  --padding-med:40px;
+  --padding-small:20px;
+
+  --radius-med:40px;
+  --radius-small:20px;
+
+  --gap-body:40px;
+  --gap-med:30px;
+  --gap-small:20px;
+
+}
+
+@font-face {
+    font-family: 'Onest',sans-serif;
+    src: url('./fonts/Onest-VariableFont_wght.ttf');
+}
+
+*{
+  font-family: "Onest", sans-serif ;
+}

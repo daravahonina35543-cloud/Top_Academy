@@ -1,0 +1,26 @@
+.button {
+    font-size: var(--size-small);
+    font-weight: 700;
+    border-radius: 50px;
+    cursor: pointer;
+    padding: 20px 30px;
+    transition: filter 0.3s ease;
+}
+
+.button:hover {
+    filter: brightness(0.85);
+}
+
+.button-primary {
+    border: none;
+}
+
+.button-secondary {
+    border: 1px solid black;
+}
+
+@media(max-width:320px){
+    .button{
+        padding: 10px 0;
+    }
+}

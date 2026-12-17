@@ -1,0 +1,91 @@
+.container{
+    height: 100%;
+    max-width: 600px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    background-color: #fff;
+    position: absolute;
+    top: 0;
+    right: 0;
+    padding: var(--padding-med);
+    transform: translateX(100%);
+    transition: transform 0.3s ease;
+    gap: var(--gap-body);
+    align-items: start;
+    
+}
+
+.container.active {
+    transform: translateX(0);
+}
+
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 1100;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s, visibility 0.3s;
+}
+
+.overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.head{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+
+}
+
+.close-btn{
+    border: none;
+    background: transparent;
+    transition: transform 0.4s ease;
+    cursor: pointer;
+}
+
+.close-btn:hover{
+    transform: rotate(360deg);
+}
+
+.close{
+    max-width: 26px;
+    width: 100%;
+}
+
+.logo{
+    max-width: 78px;
+    width: 100%;
+}
+
+.navigation-b{
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap-med);
+    font-size: var(--size-med);
+}
+
+.nav-link{
+    text-decoration: none;
+    color: var(--text);
+}
+
+.buton_cont-b{
+    display: flex;
+    gap: 15px;
+    flex-direction: column;
+    
+}
+
+@media (max-width:768px){
+    .container{
+        max-width: 80%;
+        width: 100%;
+    }
+}
