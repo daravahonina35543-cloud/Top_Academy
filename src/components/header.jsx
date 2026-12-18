@@ -4,9 +4,11 @@ import geo from "../assets/geo.svg"
 import Button from "./button/button"
 import { useState } from "react"
 import Burger from './BurgerMenu/burger'
+import Record from '../components/RecordModal/record'
 
 function Header(){
     const [menuOpen, setMenuOpen] = useState(false)
+    const [recordOpen, setRecordOpen]=useState(false)
     return(
         <>
         <header className="header">
@@ -24,7 +26,8 @@ function Header(){
                 </div>
                 <div className="buton_cont">
                     <Button className="secondary" back="#fff" color="#111">+7 (831) 281-85-99</Button>
-                    <Button className="primary" back="#D91344" color="#fff">Записаться</Button>
+                    <Button className="primary" back="#D91344" color="#fff"  onClick={()=>setRecordOpen(true)}
+                    >Записаться</Button>
                 </div>
                 <button className="burger" onClick={() => setMenuOpen(true)}>
                     <div className="burger-line"></div>
@@ -33,6 +36,12 @@ function Header(){
                 </button>
             </div>
         </header>
+        <Record
+            btntext='Записаться'
+            recordtitle='Поможем в выборе курса'
+            isOpen={recordOpen}
+            onClose={() => setRecordOpen(false)}
+        />
         <Burger
                 isOpen={menuOpen}
                 onClose={() => setMenuOpen(false)}

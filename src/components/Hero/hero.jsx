@@ -16,6 +16,8 @@ function Hero(){
             <img src={people} className="people"/>
         </div>
         <Record
+            btntext='Записаться'
+            recordtitle='Поможем в выборе курса'
             isOpen={recordOpen}
             onClose={() => setRecordOpen(false)}
         />

@@ -5,6 +5,7 @@
 
   --primary:#D91344;
   --secondary: #63D3BD;
+  --tertiary: #020747;
   --primary-dark: #8F0C2D;
   --modal-back: #E9E9E9;
 
@@ -12,6 +13,8 @@
   --size-small:16px;
   --size-title:40px;
   --size-subtitle:20px;
+  --size-slides:32px;
+  --size-main:30px;
   
 
   --margin-med:40px;
@@ -26,6 +29,7 @@
   --gap-body:40px;
   --gap-med:30px;
   --gap-small:20px;
+  --gap-cards:50px;
 
 }
 

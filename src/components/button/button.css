@@ -5,6 +5,7 @@
     cursor: pointer;
     padding: 20px 30px;
     transition: filter 0.3s ease;
+    
 }
 
 .button:hover {

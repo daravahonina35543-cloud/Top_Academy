@@ -3,7 +3,7 @@ import close from '../../assets/close.svg'
 import Form from '../Form/form'
 import max from '../../assets/max.svg'
 
-function Record({ isOpen, onClose }) {
+function Record({ isOpen, onClose,btntext,recordtitle }) {
     return (
         <div
             className={`overlay ${isOpen ? "active" : ""}`}
@@ -20,7 +20,7 @@ function Record({ isOpen, onClose }) {
                             <img src={close} className='close' alt='закрыть'/>
                         </button>
                     </div>
-                    <span className='r-title'>Поможем в выборе курса</span>
+                    <span className='r-title'> {recordtitle} </span>
                     <span className='r-subtitle'>Оставьте заявку, и менеджеры ответят на все вопросы по обучению.</span>
                     <div className='r-form'>
                         <Form>Ваше имя</Form>
@@ -31,7 +31,7 @@ function Record({ isOpen, onClose }) {
                         <Form>Корпус</Form>
                     </div>
                     <div className='r-form'>
-                        <button className='r-btn'>Записаться</button>
+                        <button className='r-btn'> {btntext} </button>
                         <button className='r-max'>
                             <img src={max} className='max'alt='мессенджер макс'/>
                             Задать вопрос

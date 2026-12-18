@@ -1,6 +1,8 @@
 import './App.css'
 import Header from './components/header'
 import Hero from './components/Hero/hero'
+import Slider from './components/Slider/slider'
+import Title from './components/Title'
 
 function App() {
 
@@ -8,6 +10,8 @@ function App() {
     <>
       <Header/>
       <Hero/>
+      <Slider/>
+      <Title>Курсы Академии Топ в Нижнем Новгороде</Title>
     </>
   )
 }
