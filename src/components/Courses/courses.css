@@ -1,0 +1,61 @@
+
+.courses-slider {
+    width: 100%;
+    overflow: hidden;
+}
+
+.courses-window {
+    width: 100%;
+    overflow: hidden;
+}
+
+.courses-track {
+    display: flex;
+    width: 100%;
+    transition: transform 0.4s ease;
+}
+
+.courses-page {
+    flex: 0 0 100%;
+    display: grid;
+    justify-content: center;
+    column-gap: 40px;
+    align-items: start;
+}
+
+.courses-column {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.courses-column .cours-cont {
+    width: 100%;
+    max-width: 386px;
+}
+
+.courses-controls {
+    display: flex;
+    justify-content:center;
+    gap: 40px;
+    margin-top: 20px;
+}
+
+.courses-controls button {
+    cursor: pointer;
+    max-width: 40px;
+    width: 100%;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--tertiary);
+    border: none;
+    border-radius: var(--radius-med);
+}
+
+.courses-controls button:disabled {
+    opacity: 0.4;
+    cursor: default;
+}

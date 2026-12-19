@@ -1,7 +1,7 @@
 header{
     width: 100%;
     display: flex;
-    padding-top: var(--padding-med);
+    padding-top: var(--padding-small);
     justify-content:space-evenly;
     position: sticky;
     top: 0;
