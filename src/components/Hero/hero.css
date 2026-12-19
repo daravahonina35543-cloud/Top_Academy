@@ -50,6 +50,8 @@
     .hero-section{
         padding: var(--padding-med) 20px;
         max-width: 668px;
+        margin-left: 10px;
+        margin-right: 10px;
     }
     .title{
         font-size: var(--size-med);
