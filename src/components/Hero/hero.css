@@ -40,9 +40,16 @@
         padding: var(--padding-med) 50px;
         max-width: 840px;
         width: 100%;
+        gap: 20px;
     }
     .people{
         display: none;
+    }
+    .title{
+        font-size: var(--size-slides);
+    }
+    .text{
+        font-size: var(--size-med);
     }
 }
 

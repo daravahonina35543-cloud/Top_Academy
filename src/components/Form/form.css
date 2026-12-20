@@ -16,3 +16,10 @@
         
     }
 }
+
+@media (max-width:768px) {
+    .form{
+        font-size: var(--size-small);
+        width: 150px;
+    }
+}

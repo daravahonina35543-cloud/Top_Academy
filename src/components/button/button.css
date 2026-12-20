@@ -19,7 +19,9 @@
 .button-secondary {
     border: 1px solid black;
 }
-
+@media (max-width:1024px) {
+    
+}
 @media(max-width:320px){
     .button{
         padding: 10px 0;

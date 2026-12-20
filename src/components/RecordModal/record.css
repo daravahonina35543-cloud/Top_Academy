@@ -118,11 +118,33 @@
     }
 }
 
-@media (max-width:1024px) {
+@media (max-width:768px) {
     .r-cont{
+        max-width: 500px;
         width: 100%;
         overflow: hidden;
+        padding: 20px;
+        
     }
-
-    
+    .r-title{
+        font-size: var(--size-med);
+    }
+    .r-subtitle{
+        font-size: var(--size-subtitle);
+        width: auto;
+    }
+    .r-max{
+        font-size: 18px;
+        gap: 10px;
+        padding: 10px;
+        width: 150px;
+    }
+    .r-btn{
+        font-size: 18px;
+        padding: 10px;
+        width: 150px;
+    }
+    .r-form{
+        gap: 10px;
+    }
 }
