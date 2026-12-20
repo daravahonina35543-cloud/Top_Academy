@@ -4,6 +4,7 @@ import Hero from './components/Hero/hero'
 import Slider from './components/Slider/slider'
 import Title from './components/Title'
 import Courses from './components/Courses/courses'
+import Directions from './components/Directions/directions'
 
 function App() {
 
@@ -12,8 +13,9 @@ function App() {
       <Header/>
       <Hero/>
       <Slider/>
-      <Title>Курсы Академии Топ в Нижнем Новгороде</Title>
+      <Title color='#020747'>Курсы Академии Топ в Нижнем Новгороде</Title>
       <Courses/>
+      <Directions/>
     </>
   )
 }

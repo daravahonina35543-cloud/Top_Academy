@@ -1,8 +1,10 @@
 import './Title.css'
 
-function Title({children}){
+function Title({children,color}){
     return(
-        <span className='main-title'>
+        <span className='main-title'
+        style={{ color: color }}
+        >
             {children}
         </span>
     )

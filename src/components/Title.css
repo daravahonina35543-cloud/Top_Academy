@@ -1,5 +1,16 @@
 .main-title{
-    font-size: var(--size-main);
-    color: var(--tertiary);
+    font-size: var(--size-title);
     font-weight: 700;
+}
+
+@media (max-width:1024px) {
+    .main-title{
+        font-size: var(--size-main);
+    }
+}
+
+@media (max-width:768px) {
+    .main-title{
+        font-size: var(--size-med);
+    }
 }
