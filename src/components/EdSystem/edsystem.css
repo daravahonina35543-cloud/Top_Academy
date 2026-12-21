@@ -1,0 +1,14 @@
+.ed-cont{
+    background-image: url(../../assets/pixelback.svg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    padding-top: 70px;
+    padding-bottom: 50px;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    margin-top: -75px;
+}

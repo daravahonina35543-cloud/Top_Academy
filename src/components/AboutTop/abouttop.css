@@ -1,0 +1,31 @@
+.about-cont{
+    display: flex;
+    flex-direction: row;
+    gap: 60px;
+}
+
+.about-block{
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap-small);
+}
+
+.about-subtitle{
+    color: var(--tertiary);
+    font-size: var(--size-subtitle);
+    font-weight: 400;
+}
+@media (max-width:1024px) {
+    .about-cont{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: var(--gap-small);
+    }
+}
+@media (max-width:768px) {
+    .about-cont{
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: var(--gap-small);
+    }
+}
