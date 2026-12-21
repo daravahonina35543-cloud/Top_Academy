@@ -59,7 +59,7 @@
         transform: translateX(-50%);
     }
 }
-@media (max-with:768px) {
+@media (max-width:768px) {
     .running-group span {
     font-size: var(--size-small);
 }
