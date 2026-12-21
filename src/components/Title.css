@@ -1,6 +1,8 @@
 .main-title{
     font-size: var(--size-title);
     font-weight: 700;
+    font-family: 'Manrope',sans-serif;
+    src: url('../fonts/Manrope-Bold.ttf');
 }
 
 @media (max-width:1024px) {

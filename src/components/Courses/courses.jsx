@@ -19,8 +19,11 @@ import img12 from '../../assets/game.png'
 import img13 from '../../assets/pc.png'
 import arrleft from '../../assets/arrow-left.svg'
 import arrright from '../../assets/arrow-right.svg'
+import Button from '../button/button'
+import Record from '../RecordModal/record'
 
 function Courses() {
+    const [recordOpen, setRecordOpen]=useState(false)
     const [position, setPosition] = useState(0)
     const [containerWidth, setContainerWidth] = useState(0)
     const windowRef = useRef(null)
@@ -121,6 +124,16 @@ function Courses() {
                     <img src={arrright} alt="Вперёд" />
                 </button>
             </div>
+            <div className='slider-btns'>
+        <Button onClick={()=>setRecordOpen(true)} className='primary' back='#63D3BD' color='#020747' size='24px'>Подобрать курс</Button>
+        <Button className='secondary'  color='#020747' size='24px'>Все курсы</Button>
+      </div>
+       <Record
+            btntext='Отправить'
+            recordtitle='Подобрать курс'
+            isOpen={recordOpen}
+            onClose={() => setRecordOpen(false)}
+        />
         </div>
     )
 }

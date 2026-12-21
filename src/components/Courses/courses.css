@@ -2,6 +2,8 @@
 .courses-slider {
     width: 100%;
     overflow: hidden;
+    display: flex;
+    flex-direction: column;
 }
 
 .courses-window {
@@ -60,6 +62,15 @@
     cursor: default;
 }
 
+.slider-btns{
+    display: flex;
+    gap: var(--gap-med);
+    margin-top: var(--margin-med);
+    align-self: center;
+}
+
 @media (max-width:768px) {
-    
+    .slider-btns{
+        flex-direction: column;
+    }
 }
