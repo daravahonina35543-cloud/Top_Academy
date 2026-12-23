@@ -12,7 +12,7 @@
 .fot-info{
     display: flex;
     flex-direction: row;
-    gap: var(--gap-med);
+    gap: 70px;
 }
 
 .fot-info-col{

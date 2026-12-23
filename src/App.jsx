@@ -23,7 +23,7 @@ function App() {
       <Courses/>
       <Directions/>
       <NewCombo/>
-      <EdSystem/>
+      
       <Title color='#020747' >Академия Топ – это</Title>
       <AboutTop/>
       <CitiLine/>

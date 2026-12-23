@@ -16,7 +16,7 @@ function Header(){
                 <a href='/'>
                 <img  className="logo" src={logo} alt="логотип"/></a>
                 <div className="navigation">
-                    <a href="#" className="nav-link">О нас</a>
+                    <a  href="/Top_Academy/about.html"className="nav-link">О нас</a>
                     <a href="#" className="nav-link">Направления</a>
                     <a href="#" className="nav-link">Мероприятия</a>
                 </div>

@@ -1,0 +1,13 @@
+.slider-dpl{
+    width: 100%;
+    background-image: url(../../assets/blow.png);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 498px;
+    flex-direction: column;
+    gap: var(--gap-body);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
