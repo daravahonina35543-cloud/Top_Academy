@@ -7,6 +7,7 @@
   --secondary: #63D3BD;
   --tertiary: #020747;
   --primary-dark: #8F0C2D;
+  --tertiary-light: #281169;
   --modal-back: #E9E9E9;
   --card-dark: #3122C0;
   --card-light: #5C2CEE;
@@ -22,7 +23,7 @@
 
   --margin-med:40px;
 
-
+  --padding-big:50px;
   --padding-med:40px;
   --padding-small:20px;
 

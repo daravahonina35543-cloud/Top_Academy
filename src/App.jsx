@@ -9,6 +9,8 @@ import NewCombo from './components/NewCombo/newcombo'
 import EdSystem from './components/EdSystem/edsystem'
 import AboutTop from './components/AboutTop/abouttop'
 import CitiLine from './components/Sity-lines/sitylines'
+import Laureate from './components/Laureate/laureate'
+import Footer from './components/Footer'
 
 function App() {
 
@@ -25,6 +27,8 @@ function App() {
       <Title color='#020747' >Академия Топ – это</Title>
       <AboutTop/>
       <CitiLine/>
+      <Laureate/>
+      <Footer/>
     </>
   )
 }
