@@ -27,7 +27,7 @@ function Burger({isOpen,onClose}){
                 <div className="navigation-b">
                     <a href="/Top_Academy/about.html" className="nav-link">О нас</a>
                     <a href="#" className="nav-link">Направления</a>
-                    <a href="#" className="nav-link">Мероприятия</a>
+                    <a href="/Top_Academy/events.html" className="nav-link">Мероприятия</a>
                 </div>
                 <div className="buton_cont-b">
                     <Button className="secondary" back="#fff" color="#111">+7 (831) 281-85-99</Button>
