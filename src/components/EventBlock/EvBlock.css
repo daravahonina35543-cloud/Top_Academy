@@ -1,0 +1,247 @@
+.ev-cont{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    gap: 50px;
+}
+
+.ev-up{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: var(--gap-med);
+}
+
+.ev-up-text{
+    display: flex;
+    flex-direction: column;
+    max-width: 500px;
+    width: 100%;
+}
+
+.ev-up-text-subtitle{
+    font-size: var(--size-main);
+    font-weight: 400;
+    color: var(--tertiary);
+}
+
+.ev-up-block{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--tertiary);
+    padding: 30px;
+    max-width: 500px;
+    width: 100%;
+    border-radius: var(--radius-med);
+}
+
+.ev-up-block-text{
+    font-size: var(--size-med);
+    font-weight: 400;
+    color: var(--title);
+    
+}
+
+.ev-filter{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.ev-filter-main{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+    border-radius: 20px;
+    background-color: var(--tertiary);
+}
+
+.ev-filter-main-text{
+    color: var(--title);
+    font-weight: 400;
+    font-size: var(--size-subtitle);
+}
+
+.ev-filter-gray{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+    border-radius: 20px;
+    background-color: var(--gray);
+    gap: 10px;
+}
+
+.ev-filter-gray-text{
+    color: var(--tertiary);
+    font-weight: 400;
+    font-size: var(--size-subtitle);
+}
+
+.ev-arr{
+    max-width: 15px;
+}
+
+.ev-geo{
+    max-width: 20px;
+}
+
+.ev-filter-clean{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+    border-radius: 20px;
+    background-color: transparent;
+    border: 2px solid var(--gray);
+    gap: 10px;
+}
+
+.ev-cards{
+    display: flex;
+    flex-direction: row;
+    gap: 60px;
+
+}
+
+.ev-card{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+}
+
+.ev-card-text{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+.ev-card-chislo{
+    color: var(--tertiary);
+    font-size: var(--size-main);
+    font-weight: 600;
+}
+
+.ev-card-title{
+    color: var(--tertiary);
+    font-size: var(--size-med);
+    font-weight: 400;
+}
+
+.ev-data{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+}
+
+.ev-time{
+    max-width: 25px;
+}
+
+.ev-time-text{
+    color: var(--tertiary);
+    font-size: var(--size-med);
+    font-weight: 200;
+}
+
+.ev-card-main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--gray);
+    gap: 20px;
+    border-radius: var(--radius-med);
+    max-width: 370px;
+    width: 100%;
+    padding: 0px 0px 20px 0px;
+}
+
+.ev-card-main-img{
+    max-width: 370px;
+    width: 100%;
+    border-radius: var(--radius-med) ;
+}
+
+.ev-card-main-info{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.ev-main-info-prim{
+    display: flex;
+    padding: 5px ;
+    border: 2px solid var(--tertiary);
+    border-radius: 50px;
+}
+
+.ev-main-info-text{
+    color: var(--tertiary);
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.ev-main-info-sec{
+    display: flex;
+    padding: 5px ;
+    background-color: var(--title);
+    border-radius: 50px;
+}
+
+.ev-very-title{
+    color: var(--tertiary);
+    font-size: var(--size-med);
+    font-weight: 700;
+    max-width: 330px;
+    align-self: center;
+}
+
+.ev-card-geo{
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+}
+
+.ev-card-geo-text{
+    font-size: var(--size-small);
+    color: var(--tertiary);
+    font-weight: 200px;
+}
+
+.ev-card-geo-img{
+    max-width: 15px;
+}
+
+@media (max-width:1024px) {
+    .ev-up{
+        flex-direction: column;
+    }
+
+    .ev-filter{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+    .ev-cards{
+        flex-direction: column;
+    }
+}
+
+@media (max-width:768px) {
+    .ev-up-text-subtitle,.ev-up-block-text,.ev-card-title,.ev-very-title{
+        font-size: var(--size-subtitle);
+    }
+    .ev-filter-main-text, .ev-filter-gray-text,.ev-time-text,.ev-main-info-text{
+        font-size: var(--size-small);
+    }
+}
